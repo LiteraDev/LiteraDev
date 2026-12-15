@@ -1,4 +1,13 @@
-### Hi there 👋
+In other languages: [Português](https://github.com/LiteraDev/LiteraDev/blob/main/LEIAME.md)
+
+## Hi there 👋
+Welcome to my GitHub page. I'm **Órion** ([they/them](https://en.pronouns.page/they/them)), also known as **Litera**, and I'm a beginner coder and I make some Minecraft data packs as a hobby.
+
+I'm also a volunteer translator at the [Brazilian Minecraft Wiki](https://minecraft.wiki/w/User:LiteraGame) and an editor for a couple other wikis.
+
+## Minecraft projects released on
+![Modrinth](https://img.shields.io/badge/modrinth-Modrinth?style=for-the-badge&logo=modrinth&logoColor=white&link=https%3A%2F%2Fmodrinth.com%2Fuser%2FLiteraGame)
+![CurseForge](https://img.shields.io/badge/curseforge-CurseForge?style=for-the-badge&logo=curseforge&logoColor=white&color=orange&link=https%3A%2F%2Fwww.curseforge.com%2Fmembers%2Fliteragame%2Fprojects)
 
 <!--
 **LiteraDev/LiteraDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
