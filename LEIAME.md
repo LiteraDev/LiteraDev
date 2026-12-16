@@ -5,9 +5,9 @@ Boas-vindas à minha página do GitHub. Me chamo **Órion** ([ê/elu/e](https://
 
 Também sou ume tradutore voluntárie da [Minecraft Wiki Brasil](https://pt.minecraft.wiki/w/Usuário:LiteraGame) e auxilio na edição de diversas outras wikis.
 
-## Projetos do Minecraft publicados
-![Modrinth](https://img.shields.io/badge/modrinth-Modrinth?style=for-the-badge&logo=modrinth&logoColor=white&link=https%3A%2F%2Fmodrinth.com%2Fuser%2FLiteraGame)
-![CurseForge](https://img.shields.io/badge/curseforge-CurseForge?style=for-the-badge&logo=curseforge&logoColor=white&color=orange&link=https%3A%2F%2Fwww.curseforge.com%2Fmembers%2Fliteragame%2Fprojects)
+<h2>Projetos do Minecraft publicados</h2>
+<a href="https://modrinth.com/user/LiteraGame" ><img src="https://img.shields.io/badge/modrinth-Modrinth?style=for-the-badge&logo=modrinth&logoColor=white" /></a>
+<a href="https://www.curseforge.com/members/literagame/projects" ><img src="https://img.shields.io/badge/curseforge-CurseForge?style=for-the-badge&logo=curseforge&logoColor=white&color=orange" /></a>
 
 <!--
 **LiteraDev/LiteraDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
